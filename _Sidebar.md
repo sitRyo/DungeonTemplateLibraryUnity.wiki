@@ -1,0 +1,16 @@
+
+### [Version History 📜](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/Version-History)
+
+### [Roadmap 🏛](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/Roadmap)
+
+---
+
+# [**API reference 📚**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
+
+### [API reference 📚](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
+
+---
+
+# [**License** 💳](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/master/LICENSE_1_0.txt)
+
+### [**View License** 💳](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/master/LICENSE_1_0.txt)
