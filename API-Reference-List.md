@@ -32,7 +32,7 @@
 # コンソール出力(DTL.Console)
 |クラス名|説明|対応バージョン|
 |:---|:---|:---|
-|[OutputConsole](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|コンソール出力|v0.1.0|
+|[OutputConsole](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Console.OutputConsole-%28%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E5%87%BA%E5%8A%9B%29)|コンソール出力|v0.1.0|
 
 # 対応予定(DTL.Shape)
 |クラス名|説明|対応バージョン|
