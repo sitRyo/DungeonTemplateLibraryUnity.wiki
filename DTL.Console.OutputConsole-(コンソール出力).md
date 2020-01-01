@@ -49,5 +49,5 @@ public class GenerateIsland : MonoBehaviour {
 ```
 
 ## Output
-![DrawRaw](wiki/Images/ApiOutputConsole2.png)
-![DrawFunc](wiki/Images/ApiOutputConsole3.png)
+<img width="526" alt="ApiOutputConsole3" src="https://user-images.githubusercontent.com/37650565/71643419-e0049980-2cfc-11ea-90e7-72f1189955b2.png">
+<img width="503" alt="ApiOutputConsole2" src="https://user-images.githubusercontent.com/37650565/71643418-e0049980-2cfc-11ea-8851-61a6125e643e.png">
