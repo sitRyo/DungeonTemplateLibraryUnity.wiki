@@ -22,11 +22,11 @@
 # ユーティリティ（DTL.Util）
 |クラス名|説明|対応バージョン|
 |:---|:---|:---|
-|[PerlinNoise](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|パーリンノイズ生成｜v0.1.0|
+|[PerlinNoise](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|パーリンノイズ生成|v0.1.0|
 |[TerrainUtil](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|HeightMap出力|v0.1.0|
 
 # エディター拡張
-[**>> DTL Editor Extension **](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)
+[>> DTL Editor Extension](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)
 
 
 # コンソール出力(DTL.Console)
