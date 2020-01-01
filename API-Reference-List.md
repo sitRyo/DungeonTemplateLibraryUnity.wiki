@@ -21,6 +21,7 @@
 
 # 対応予定
 |クラス名|説明|対応バージョン|
+|:---|:---|:---|
 |[CellularAutomatonIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|RPG地形生成(1bit)|v0.X.0|
 |[Chess](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|チェス生成|v0.X.0|
 |[DobutsuShogi](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DobutsuShogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|将棋生成|v0.X.0|
