@@ -3,7 +3,7 @@ Matrixに値を書き込みます。返り値は常に`bool`です。
 
 ## バージョン v0.1.0以降
 ```cs
-public bool DTL.Shape.IDrawer<T>(T[,] matrix);
+public bool DTL.Shape.IDrawer<T>.Draw(T[,] matrix);
 ```
 
 ## パラメータ
