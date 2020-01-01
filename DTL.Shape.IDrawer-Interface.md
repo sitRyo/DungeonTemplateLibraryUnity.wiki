@@ -12,7 +12,7 @@ public interface DTL.Shape.IDrawer<in TMatrixVar>
 ## メソッド
 |**Modifier & Type**|**Name**|**Descriptions**|
 |:---|:---|:---|
-|**bool**|**Draw(T[,])**|Matrixに描画する|
+|**bool**|**[Draw(T[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|
 
 ## 拡張メソッド
 なし
