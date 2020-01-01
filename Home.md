@@ -5,3 +5,5 @@
 ![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/Logo/logo_color800_2.gif)
 
 Welcome to the DungeonTemplateLibrary wiki!
+
+**[>> How to install :mortar_board:](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/How-to-install)**
