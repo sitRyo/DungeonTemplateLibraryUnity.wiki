@@ -21,6 +21,11 @@ namespace DTL.Console {
 | OutputConsole() | Matrixの内容をそのまま出力するOutputConsoleのインスタンスを生成します。 |v0.1.0|
 |OutputConsole(Func<Int32, bool> func, string lhs, string rhs)|Matrixの各要素に対して, `Func` の条件を満たす場合 `rhs` を、条件を満たさない場合は `lhs` を出力するOutputConsoleのインスタンスを生成します。|v0.1.0|
 
+## メソッド
+|**Name**|**Descriptions**|**Version**|
+|---|---|---|
+|**Draw**|Matrixに描画する|v0.1.0|
+
 ## Examples (C#)
 ```cs
 using UnityEngine;
