@@ -13,18 +13,21 @@ namespace DTL.Console {
 `OutputConsole` とは **"UnityEditorのConsoleにMatrixの内容を描画する"** 機能を持つクラスである。
 
 ## インターフェース
-[**IDrawer<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/v2018.1.3/Assets/DungeonTemplateLibrary/Scripts/Shape/IDrawer.cs)
+[**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/v2018.1.3/Assets/DungeonTemplateLibrary/Scripts/Shape/IDrawer.cs)
 
 ## コンストラクタ
 |**Constructors**|**Descriptions**|**Version**|
 |---|---|---|
-| OutputConsole() | Matrixの内容をそのまま出力するOutputConsoleのインスタンスを生成します。 |v0.1.0|
-|OutputConsole(Func<Int32, bool> func, string lhs, string rhs)|Matrixの各要素に対して, `Func` の条件を満たす場合 `rhs` を、条件を満たさない場合は `lhs` を出力するOutputConsoleのインスタンスを生成します。|v0.1.0|
+| **OutputConsole()** | Matrixの内容をそのまま出力するOutputConsoleのインスタンスを生成します。 |v0.1.0|
+|**OutputConsole(Func<Int32, bool> func, string lhs, string rhs)**|Matrixの各要素に対して, `Func` の条件を満たす場合 `rhs` を、条件を満たさない場合は `lhs` を出力するOutputConsoleのインスタンスを生成します。|v0.1.0|
 
 ## メソッド
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
-|**Draw**|Matrixに描画する|v0.1.0|
+## インターフェースの実装
+|**Name**|**Descriptions**|**Version**|
+|---|---|---|
+|**Draw(int[,])**|Matrixに描画する|v0.1.0|
 
 ## Examples (C#)
 ```cs
