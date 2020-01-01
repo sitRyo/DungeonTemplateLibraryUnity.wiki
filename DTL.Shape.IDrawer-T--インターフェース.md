@@ -10,9 +10,9 @@ public interface DTL.Shape.IDrawer<in TMatrixVar>
 なし
 
 ## メソッド
-|Modifier & Type|Name|Descriptions|
-|---|---|---|
-|bool|Draw(T[,])|Matrixに描画する|
+|**Modifier & Type**|**Name**|**Descriptions**|
+|:---|:---|:---|
+|**bool**|**Draw(T[,])**|Matrixに描画する|
 
 ## 拡張メソッド
 なし
