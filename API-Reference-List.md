@@ -19,7 +19,22 @@
 |[SimpleRogueLike](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|簡易ローグライク生成|v0.1.0|
 |[SimpleVoronoiIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|島生成|v0.1.0|
 
-# 対応予定
+# ユーティリティ（DTL.Util）
+|クラス名|説明|対応バージョン|
+|:---|:---|:---|
+|[PerlinNoise](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|パーリンノイズ生成｜v0.1.0|
+|[TerrainUtil](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|HeightMap出力|v0.1.0|
+
+# エディター拡張
+[**>> DTL Editor Extension **](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)
+
+
+# コンソール出力(DTL.Console)
+|クラス名|説明|対応バージョン|
+|:---|:---|:---|
+|[OutputConsole](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|コンソール出力|v0.1.0|
+
+# 対応予定(DTL.Shape)
 |クラス名|説明|対応バージョン|
 |:---|:---|:---|
 |[CellularAutomatonIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|RPG地形生成(1bit)|v0.X.0|
