@@ -13,7 +13,7 @@ namespace DTL.Console {
 `OutputConsole` とは **"UnityEditorのConsoleにMatrixの内容を描画する"** 機能を持つクラスである。
 
 ## インターフェース
-[**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/v2018.1.3/Assets/DungeonTemplateLibrary/Scripts/Shape/DTL.Shape.IDrawer-Interface)
+[**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)
 
 ## コンストラクタ
 |**Constructors**|**Descriptions**|**Version**|
