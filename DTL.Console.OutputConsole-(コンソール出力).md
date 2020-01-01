@@ -1,5 +1,5 @@
 ## バージョン 0.1.0以降
-**Source >> [DTL.Console.OutputConsole](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/v2018.1.3/Assets/DungeonTemplateLibrary/Scripts/Console/OutputConsole.cs)**
+**Source >> [DTL.Console.OutputConsole](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)**
 
 ```cs
 
@@ -22,12 +22,12 @@ namespace DTL.Console {
 |**OutputConsole(Func<Int32, bool> func, string lhs, string rhs)**|Matrixの各要素に対して, `Func` の条件を満たす場合 `rhs` を、条件を満たさない場合は `lhs` を出力するOutputConsoleのインスタンスを生成します。|v0.1.0|
 
 ## メソッド
-|**Name**|**Descriptions**|**Version**|
-|---|---|---|
+なし
+
 ## インターフェースの実装
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
-|**Draw(int[,])**|Matrixに描画する|v0.1.0|
+|**[Draw(int32[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|v0.1.0|
 
 ## Examples (C#)
 ```cs
