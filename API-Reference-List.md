@@ -2,7 +2,7 @@
 
 |クラス名|説明|対応バージョン|
 |:---|:---|:---|
-|[AscendingOrder](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shpae.AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|昇順生成|v0.1.0|
+|[AscendingOrder](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|昇順生成|v0.1.0|
 |[Border](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|枠生成|v0.1.0|
 |[BorderOdd](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|奇数枠生成|v0.1.0|
 |[CellularAutomatonMixIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|RPG地形生成|v0.1.0|
