@@ -20,8 +20,8 @@ namespace DTL.Range {
 |---|---|---|
 |**uint startX**|描画の開始点X|v0.1.0|
 |**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|四角形の大きさW|v0.1.0|
-|**uint height**|四角形の大きさH|v0.1.0|
+|**uint width**|描画横幅W|v0.1.0|
+|**uint height**|描画縦幅H|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**
