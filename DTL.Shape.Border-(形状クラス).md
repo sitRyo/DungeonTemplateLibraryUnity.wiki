@@ -8,7 +8,7 @@ namespace DTL.Shape {
 # 概要
 `Border`とは **"Matrixの描画範囲の周囲1マスに描画値を設置する"** 機能を持つクラスである。
 
-描画範囲の全てを必ず塗りつぶすとは限らない
+描画範囲の全てを必ず塗りつぶすとは限らない **(Matrixの初期化が必要)**
 
 ## 継承
 [**DTL.Base.RectBaseWithValue\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue) → **DTL.Shape.AscendingOrder**
@@ -19,9 +19,9 @@ namespace DTL.Shape {
 ## コンストラクタ
 |**Constructors**|**Descriptions**|**Version**|
 |---|---|---|
-|**Border()**|Matrixの内容をそのまま出力するAscendingOrderのインスタンスを生成します。|v0.1.0|
-|**Border(int drawValue)**|初期描画値を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
-|**Border(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange)**|初期描画値と描画範囲を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
+|**Border()**|Matrixの内容をそのまま出力するBorderのインスタンスを生成します。|v0.1.0|
+|**Border(int drawValue)**|初期描画値を指定したBorderのインスタンスを生成します。|v0.1.0|
+|**Border(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange**|初期描画値と描画範囲を指定したBorderのインスタンスを生成します。|v0.1.0|
 |**Border(int drawValue, uint startX, uint startY, uint width, uint height)**|初期描画値と描画範囲を指定したBorderのインスタンスを生成します。|v0.1.0|
 
 ## プロパティ
