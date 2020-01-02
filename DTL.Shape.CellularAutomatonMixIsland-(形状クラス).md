@@ -75,15 +75,15 @@ public class CellularAutomatonMixIslandGenerator : MonoBehaviour {
 
 	public int width = 50;
 	public int height = 50;
-    public uint loopNum = 5;
+        public uint loopNum = 5;
 	public List<int> list = new List<int>();
-    CellularAutomatonMixIsland cellularAutomatonMixIsland;
+        CellularAutomatonMixIsland cellularAutomatonMixIsland;
+
 	void Start () {
-        var matrix = new int[height, width];
-		cellularAutomatonMixIsland = new CellularAutomatonMixIsland(loopNum, list);
-        cellularAutomatonMixIsland.Draw(matrix);
-        new OutputConsole().Draw(matrix);
-        
+            var matrix = new int[height, width];
+            cellularAutomatonMixIsland = new CellularAutomatonMixIsland(loopNum, list);
+            cellularAutomatonMixIsland.Draw(matrix);
+            new OutputConsole().Draw(matrix);
 	}
 }
 
