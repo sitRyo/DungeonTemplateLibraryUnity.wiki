@@ -5,8 +5,8 @@
 |[AscendingOrder](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|昇順生成|v0.1.0|
 |[Border](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|枠生成|v0.1.0|
 |[BorderOdd](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|奇数枠生成|v0.1.0|
-|[CellularAutomatonMixIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)|RPG地形生成|v0.1.0|
-|[ClusteringMaze](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|迷路生成|v0.1.0|
+|[CellularAutomatonMixIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|RPG地形生成|v0.1.0|
+|[ClusteringMaze](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|迷路生成|v0.1.0|
 |[DiamondSquareAverageCornerIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|半島地形生成|v0.1.0|
 |[DiamondSquareAverageIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|島地形生成|v0.1.0|
 |[FractalIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|諸島生成|v0.1.0|
