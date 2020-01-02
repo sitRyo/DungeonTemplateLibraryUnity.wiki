@@ -21,7 +21,7 @@ namespace DTL.Shape {
 |---|---|---|
 |**BorderOdd()**|Matrixの内容をそのまま出力するBorderOddのインスタンスを生成します。|v0.1.0|
 |**BorderOdd(int drawValue)**|初期描画値を指定したBorderOddのインスタンスを生成します。|v0.1.0|
-|**BorderOdd(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange)**|初期描画値と描画範囲を指定したBorderOddのインスタンスを生成します。|v0.1.0|
+|**BorderOdd(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange)**|初期描画値と描画範囲を指定したBorderOddのインスタンスを生成します。|v0.1.0|
 |**BorderOdd(int drawValue, uint startX, uint startY, uint width, uint height)**|初期描画値と描画範囲を指定したBorderOddのインスタンスを生成します。|v0.1.0|
 
 ## プロパティ
