@@ -49,17 +49,17 @@ DTL.Base {
 
 ## Example(C#)
 ```cs
-    MatrixRange matrixRange = new MatrixRange(1,1,2,3);
-    MatrixRange matrixRange2 = new MatrixRange(1,1,2,3);
-    MatrixRange matrixRange3 = new MatrixRange(1,2,3,3);
-    MatrixRange matrixRange4 = new MatrixRange(1,2,3,1);
+MatrixRange matrixRange = new MatrixRange(1,1,2,3);
+MatrixRange matrixRange2 = new MatrixRange(1,1,2,3);
+MatrixRange matrixRange3 = new MatrixRange(1,2,3,3);
+MatrixRange matrixRange4 = new MatrixRange(1,2,3,1);
 
-    Debug.Log(matrixRange.Equals(matrixRange2));
-    Debug.Log(matrixRange.Equals(matrixRange3));
-    Debug.Log(matrixRange <= matrixRange2);
-    Debug.Log(matrixRange >= matrixRange2);
-    Debug.Log(matrixRange < matrixRange3);
-    Debug.Log(matrixRange > matrixRange3);
+Debug.Log(matrixRange.Equals(matrixRange2));
+Debug.Log(matrixRange.Equals(matrixRange3));
+Debug.Log(matrixRange <= matrixRange2);
+Debug.Log(matrixRange >= matrixRange2);
+Debug.Log(matrixRange < matrixRange3);
+Debug.Log(matrixRange > matrixRange3);
 ```
 
 ## Output
