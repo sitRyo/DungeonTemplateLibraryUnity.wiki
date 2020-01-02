@@ -48,9 +48,10 @@ public class GenerateIsland : MonoBehaviour {
 
     private DiamondSquareAverageCornerIsland diamondSquareAverageCornerIsland;
 
-	void Start() {
+    void Start() {
         var matrix = new int[height, width];
-	    diamondSquareAverageCornerIsland = new DiamondSquareAverageCornerIsland(minValue, altitude, addAltitude);
+	diamondSquareAverageCornerIsland = 
+            new DiamondSquareAverageCornerIsland(minValue, altitude, addAltitude);
         diamondSquareAverageCornerIsland.Draw(matrix);
 
         new OutputConsole().Draw(matrix);
