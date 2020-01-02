@@ -18,6 +18,15 @@ DTL.Range.RectBaseWithValue<TDerived>
 |**RectBaseWithValue(int drawValue)**|初期描画値を指定したRectBaseWithValueのインスタンスを生成します。|v0.1.0|
 |**RectBaseWithValue(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange)**|初期描画値と描画範囲を指定したRectBaseWithValueのインスタンスを生成します。|v0.1.0|
 |**RectBaseWithValue(int drawValue, uint startX, uint startY, uint width, uint height)**|初期描画値と描画範囲を指定したRectBaseWithValueのインスタンスを生成します。|v0.1.0|
+
+## プロパティ
+|**Name**|**Descriptions**|**Version**|
+|---|---|---|
+|**uint startX**|描画の開始点X|v0.1.0|
+|**uint startY**|描画の開始点Y|v0.1.0|
+|**uint width**|描画横幅W|v0.1.0|
+|**uint height**|描画縦幅H|v0.1.0|
+
 ## メソッド
 ### **描画範囲取得/描画値取得**
 |**Name**|**Descriptions**|**Version**|
