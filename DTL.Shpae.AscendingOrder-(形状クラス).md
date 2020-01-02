@@ -21,7 +21,7 @@ namespace DTL.Shape {
 |---|---|---|
 |**AscendingOrder**|Matrixの内容をそのまま出力するAscendingOrderのインスタンスを生成します。|v0.1.0|
 |**AscendingOrder(int drawValue)**|初期描画値を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
-|**AscendingOrder(int drawValue, DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange**|初期描画値と描画範囲を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
+|**AscendingOrder(int drawValue, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange)**|初期描画値と描画範囲を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
 |**AscendingOrder(int drawValue, uint startX, uint startY, uint width, uint height)**|初期描画値と描画範囲を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
 
 ## プロパティ
