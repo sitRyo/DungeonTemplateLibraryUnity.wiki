@@ -11,7 +11,7 @@ namespace DTL.Shape {
 描画範囲の全てを必ず塗りつぶす。
 
 ## 継承
-[**DTL.Base.RectBaseWithValue\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/blob/v2018.1.3/Assets/DungeonTemplateLibrary/Scripts/Range/DTL.Range.RectBaseWithValue) → **DTL.Shape.AscendingOrder**
+[**DTL.Base.RectBaseWithValue\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue) → **DTL.Shape.AscendingOrder**
 
 ## インターフェース
 [**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)
