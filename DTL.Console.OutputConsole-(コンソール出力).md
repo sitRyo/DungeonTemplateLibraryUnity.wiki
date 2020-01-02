@@ -21,6 +21,9 @@ namespace DTL.Console {
 | **OutputConsole()** | Matrixの内容をそのまま出力するOutputConsoleのインスタンスを生成します。 |v0.1.0|
 |**OutputConsole(Func<int, bool> func, string lhs, string rhs)**|Matrixの各要素に対して, `Func` の条件を満たす場合 `rhs` を、条件を満たさない場合は `lhs` を出力するOutputConsoleのインスタンスを生成します。|v0.1.0|
 
+## プロパティ
+なし
+
 ## メソッド
 なし
 
