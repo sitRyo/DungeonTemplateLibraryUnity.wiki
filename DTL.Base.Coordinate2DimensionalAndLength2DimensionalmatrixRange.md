@@ -49,6 +49,8 @@ DTL.Base {
 
 ## Example(C#)
 ```cs
+using MatrixRange = Coordinate2DimensionalAndLength2Dimensional;
+
 MatrixRange matrixRange = new MatrixRange(1,1,2,3);
 MatrixRange matrixRange2 = new MatrixRange(1,1,2,3);
 MatrixRange matrixRange3 = new MatrixRange(1,2,3,3);
