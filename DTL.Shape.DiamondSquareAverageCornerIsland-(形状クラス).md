@@ -112,7 +112,7 @@ public class GenerateIsland : MonoBehaviour {
 }
 ```
 
-## Output
+### Output
 ```
 110 109 108 107 106 105 104 103 102 101 100 99 98 97 96 95 95 0 0 0 
 109 114 111 109 108 106 105 107 101 107 105 106 99 100 97 96 90 0 0 0 
@@ -158,7 +158,7 @@ public class GenerateIsland : MonoBehaviour {
 ........................................
 ```
 
-### TerrainUtilによるHeightMapの出力
+### TerrainUtilによるHeightMapの出力例
 ```cs
 public class GenerateDiamondSquareAverageCornerIsland : MonoBehaviour {
     public int depth = 20;
@@ -182,6 +182,6 @@ public class GenerateDiamondSquareAverageCornerIsland : MonoBehaviour {
     }
 }
 ```
-
+### Output
 ![IMG_0187](https://user-images.githubusercontent.com/37650565/71711239-6d520600-2e43-11ea-921c-0c6a460d4238.JPG)
 ![IMG_0185](https://user-images.githubusercontent.com/37650565/71711243-6f1bc980-2e43-11ea-900b-ed302dd50a1e.JPG)
