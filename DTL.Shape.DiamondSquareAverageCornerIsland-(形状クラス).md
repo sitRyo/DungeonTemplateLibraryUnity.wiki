@@ -158,3 +158,30 @@ public class GenerateIsland : MonoBehaviour {
 ........................................
 ```
 
+### TerrainUtilによるHeightMapの出力
+```cs
+public class GenerateDiamondSquareAverageCornerIsland : MonoBehaviour {
+    public int depth = 20;
+    public int width = 64;
+    public int height = 64;
+    public int minValue = 10;
+    public int altitude = 150;
+    public int addAltitude = 75;
+
+    private Terrain terrain;
+    private DiamondSquareAverageCornerIsland diamondSquareAverageCornerIsland;
+
+    public List<Texture2D> texture2D = new List<Texture2D>();
+
+    void Start() {
+        diamondSquareAverageCornerIsland = new DiamondSquareAverageCornerIsland(minValue, altitude, addAltitude);
+        this.terrain = GetComponent<Terrain>();
+        TerrainUtil terrainUtil =
+            new TerrainUtil(terrain, texture2D, diamondSquareAverageCornerIsland, height + 1, width + 1, depth);
+        terrainUtil.Draw();
+    }
+}
+```
+
+![IMG_0187](https://user-images.githubusercontent.com/37650565/71711239-6d520600-2e43-11ea-921c-0c6a460d4238.JPG)
+![IMG_0185](https://user-images.githubusercontent.com/37650565/71711243-6f1bc980-2e43-11ea-900b-ed302dd50a1e.JPG)
