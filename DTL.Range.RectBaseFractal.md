@@ -14,17 +14,17 @@ namespace DTL.Range {
 ## コンストラクタ
 |**Constructors**|**Descriptions**|**Version**|
 |---|---|---|
-|**DiamondSquareAverageCornerIsland()**|Matrixの内容をそのまま出力するDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland(uint startX, uint startY, uint width, uint height)**|描画範囲を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|ｖ0.1.0|
-|**DiamondSquareAverageCornerIsland(int minValue)**|HeightMapの最低高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|ｖ0.1.0|
-|**DiamondSquareAverageCornerIsland(int minValue, int altitude)**|HeightMapの最低高度と高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland(int minValue, int altitude, int addAltitude)**|HeightMapの最低高度と高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue)**|描画範囲と最低高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue, int altitude)**|描画範囲と最低高度, 高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland(uint startX, uint startY, uint width, uint height, int minValue)**|描画範囲と最低高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland(uint startX, uint startY, uint width, uint height, int minValue, int altitude)**|描画範囲と最低高度, 高度を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
-|**DiamondSquareAverageCornerIsland(uint startX, uint startY, uint width, uint height, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したDiamondSquareAverageCornerIslandのインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>()**|Matrixの内容をそのまま出力するRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>(uint startX, uint startY, uint width, uint height)**|描画範囲を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|ｖ0.1.0|
+|**RectBaseFractal\<TDerived>(int minValue)**|HeightMapの最低高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|ｖ0.1.0|
+|**RectBaseFractal\<TDerived>(int minValue, int altitude)**|HeightMapの最低高度と高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>(int minValue, int altitude, int addAltitude)**|HeightMapの最低高度と高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue)**|描画範囲と最低高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue, int altitude)**|描画範囲と最低高度, 高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>(uint startX, uint startY, uint width, uint height, int minValue)**|描画範囲と最低高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>(uint startX, uint startY, uint width, uint height, int minValue, int altitude)**|描画範囲と最低高度, 高度を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
+|**RectBaseFractal\<TDerived>(uint startX, uint startY, uint width, uint height, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
 ## プロパティ
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
