@@ -6,10 +6,10 @@ namespace DTL.Range {
 ```
 
 # 概要
-`DTL.Range.RectBaseRogueLike`とは **"四角形の描画範囲を持つクラス"** である。
+`DTL.Range.RectBaseRogueLike`とは **"ローグライクダンジョンに関する情報を保存する基本クラス"** である。
 
 ## 継承
-[**BasicRect\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect) → RectBaseFractal\<TDerived>
+[**BasicRect\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect) → RectBaseRogueLike\<TDerived>
 
 ## コンストラクタ
 ```cs
