@@ -6,9 +6,9 @@ namespace DTL.Shape {
 ```
 
 # 概要
-`RogueLike`とは **"Matrixの描画範囲に"** 機能を持つクラスである。
+`RogueLike`とは **"Matrixの描画範囲にローグライクダンジョンを生成する"** 機能を持つクラスである。
 
-描画範囲の全てを必ず塗りつぶすとは限らない **(Matrixの初期化が必要)**
+描画範囲の全てを必ず塗りつぶす。
 
 ## 継承
 [**DTL.Base.RectBaseRogueLike\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike) → **DTL.Shape.RogueLike**
