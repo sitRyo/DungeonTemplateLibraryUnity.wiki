@@ -27,38 +27,39 @@ public RogueLike(RogueLikeList drawValue)
 // (4)
 public RogueLike(RogueLikeList drawValue, uint maxWay)
 // (5)
-public RogueLike(RogueLikeList drawValue, uint maxWay, MatrixRange roomRange)
+public RogueLike(RogueLikeList drawValue, uint maxWay, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange)
 // (6)
-public RogueLike(RogueLikeList drawValue, uint maxWay, MatrixRange roomRange, MatrixRange wayRange)
+public RogueLike(RogueLikeList drawValue, uint maxWay, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) wayRange)
 // (7)
 public RogueLike(int outsideWallId, int insideWallId, int roomId, int entranceId, int wayId)
 // (8)
 public RogueLike(int outsideWallId, int insideWallId, int roomId, int entranceId, int wayId, uint maxWay)
 // (9)
 public RogueLike(int outsideWallId, int insideWallId, int roomId, int entranceId, int wayId, uint maxWay,
-            MatrixRange roomRange)
+            [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange)
 // (10)
 public RogueLike(int outsideWallId, int insideWallId, int roomId, int entranceId, int wayId, uint maxWay,
-            MatrixRange roomRange, MatrixRange wayRange)
+            [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) wayRange)
 // (11)
-public RogueLike(MatrixRange matrixRange, RogueLikeList drawValue, uint maxWay)
+public RogueLike([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, RogueLikeList drawValue, uint maxWay)
 // (12)
-public RogueLike(MatrixRange matrixRange, RogueLikeList drawValue, uint maxWay, MatrixRange roomRange)
+public RogueLike([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, RogueLikeList drawValue, uint maxWay, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange)
 // (13)
-public RogueLike(MatrixRange matrixRange, RogueLikeList drawValue, uint maxWay, MatrixRange roomRange,
-            MatrixRange wayRange)
+public RogueLike([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, RogueLikeList drawValue, uint maxWay,     [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) wayRange)
 // (14)
 public RogueLike(uint startX, uint startY, uint width, uint height, RogueLikeList drawValue,
             uint maxWay)
 // (15)            
 public RogueLike(uint startX, uint startY, uint width, uint height, RogueLikeList drawValue,
-            uint maxWay, MatrixRange roomRange)
+            uint maxWay, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange)
 // (16)
 public RogueLike(uint startX, uint startY, uint width, uint height, RogueLikeList drawValue,
-            uint maxWay, MatrixRange roomRange, MatrixRange wayRange)
+            uint maxWay, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) roomRange, [DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) wayRange)
 // (17)
-public RogueLike(MatrixRange matrixRange)            
+public RogueLike([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange)         
 ```
+
+
 
 ## プロパティ
 |**Name**|**Descriptions**|**Version**|
@@ -134,6 +135,8 @@ public RogueLike(MatrixRange matrixRange)
 
 ## Examples (C#)
 ```cs
+using MatrixRange = 
+
 public class GenerateRogueLikeDungeon : MonoBehaviour {
     private readonly int height = 32;
     private readonly int width = 48;
@@ -149,17 +152,6 @@ public class GenerateRogueLikeDungeon : MonoBehaviour {
     public GameObject Entrance;
     public GameObject Way;
 
-
-    /*#################################################################################
-         * RogueLike Constructor
-         " outsideWallId: 外壁として出力する値 (The number represents as OutsideWall)
-         * insideWallId: 内壁として出力する値 (The number represents as InsideWall)
-         * roomId: 部屋として出力する値 (The number represents as Room)
-         * wayId: 部屋と部屋をつなぐ道として出力する値 (The number represents as Room)
-         * maxWay: 部屋と道の最大生成数 (The maximum number Room + Way)
-         * roomRange: 部屋の最低限の大きさ(x, y), ランダム性(w, h) (The minimum number and random)
-         * wayRange: 道の最低限の大きさ(x, y), ランダム性(w, h) (The minimum number and random)
-     *#################################################################################*/
     RogueLike rogueLike = new RogueLike(0, 1, 2, 3, 4, 30,
         new MatrixRange(3, 3, 2, 2), new MatrixRange(3, 3, 4, 4));
 
