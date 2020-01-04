@@ -59,6 +59,15 @@ public RogueLike(uint startX, uint startY, uint width, uint height, RogueLikeLis
 public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange)         
 ```
 
+(1) 空のRogueLikeのインスタンスを生成する。
+(2), (17) 描画範囲を指定したRogueLikeのインスタンスを生成する。
+(3), (7) 描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と指定したRogueLikeのインスタンスを生成する。
+(4), (8) 描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と部屋と道の最大生成数を指定したRogueLikeのインスタンスを生成する。
+(5), (9) 描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と部屋と道の最大生成数, 部屋の大きさを指定したRogueLikeのインスタンスを生成する。
+(6), (10) 描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と生成する道の数, 部屋の大きさ, 部屋と道の最大生成数を指定したRogueLikeのインスタンスを生成する。
+(11), (14) 描画範囲と描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList), 部屋と道の最大生成数を指定したRogueLikeのインスタンスを生成する。
+(12), (15) 描画範囲と描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と部屋と道の最大生成数, 部屋の大きさを指定したRogueLikeのインスタンスを生成する。
+(13), (16) 描画範囲と描画値[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)と生成する道の数, 部屋の大きさ, 部屋と道の最大生成数を指定したRogueLikeのインスタンスを生成する。
 
 
 ## プロパティ
@@ -75,7 +84,8 @@ public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 |**uint width**|描画横幅W|v0.1.0|
 |**uint height**|描画縦幅H|v0.1.0|
 
-## メソッド### **描画範囲取得/描画値取得**
+## メソッド
+### **描画範囲取得/描画値取得**
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
 |[**GetPointX**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetPointX)|描画始点座標Xを取得|v0.1.0|
