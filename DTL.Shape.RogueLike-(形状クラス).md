@@ -135,7 +135,7 @@ public RogueLike([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRang
 
 ## Examples (C#)
 ```cs
-using MatrixRange = 
+using MatrixRange = DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange;
 
 public class GenerateRogueLikeDungeon : MonoBehaviour {
     private readonly int height = 32;
