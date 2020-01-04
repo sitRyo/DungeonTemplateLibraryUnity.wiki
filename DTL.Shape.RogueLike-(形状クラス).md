@@ -198,4 +198,6 @@ public class GenerateRogueLikeDungeon : MonoBehaviour {
 ```
 
 ## Output
+[![Unity](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Unity/Screenshot/rl540.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
+[![Unity](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Unity/Screenshot/rl270_ch.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
