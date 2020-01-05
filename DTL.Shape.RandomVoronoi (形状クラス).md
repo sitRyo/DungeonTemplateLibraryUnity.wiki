@@ -12,7 +12,6 @@ namespace DTL.Shape {
 [**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)
 
 ## コンストラクタ
-DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 ```cs
 // (1)
 RandomVoronoi()
@@ -25,15 +24,15 @@ RandomVoronoi(int drawValue, double probabilityValue, int trueColor)
 // (5)
 RandomVoronoi(int drawValue, double probabilityValue, int trueColor, int falseColor) {
 // (6)
-RandomVoronoi(MatrixRange matrixRange)
+RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange)
 // (7)
-RandomVoronoi(MatrixRange matrixRange, int drawValue)
+RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange, int drawValue)
 // (8)
-RandomVoronoi(MatrixRange matrixRange, int drawValue, double probabilityValue)
+RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange, int drawValue, double probabilityValue)
 // (9)
-RandomVoronoi(MatrixRange matrixRange, int drawValue, double probabilityValue, int trueColor) 
+RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange, int drawValue, double probabilityValue, int trueColor) 
 // (10)
-RandomVoronoi(MatrixRange matrixRange, int drawValue, double probabilityValue, int trueColor, int falseColor) 
+RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange, int drawValue, double probabilityValue, int trueColor, int falseColor) 
 ```
 |**説明**|
 |---|
