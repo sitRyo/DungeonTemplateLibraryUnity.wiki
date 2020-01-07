@@ -33,7 +33,8 @@ namespace DTL.Shape {
 |**uint width**|描画横幅W|v0.1.0|
 |**uint height**|描画縦幅H|v0.1.0|
 
-## メソッド### **描画範囲取得/描画値取得**
+## メソッド
+### **描画範囲取得/描画値取得**
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
 |[**GetPointX**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetPointX)|描画始点座標Xを取得|v0.1.0|
