@@ -6,10 +6,10 @@ namespace DTL.Shape {
 ```
 
 # 概要
-`FractalIsland`とは **""** 機能を持つクラスである。
+`FractalIsland`とは **"Matrixにフラクタルな地形を生成する"** 機能を持つクラスである。
 
 ## 継承
-[**DTL.Base.RectBaseWithValue\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue) → **DTL.Shape.AscendingOrder**
+[**DTL.Base.RectBaseFractal\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal) → **DTL.Shape.FractalIsland**
 
 ## インターフェース
 [**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)
@@ -61,7 +61,8 @@ FractalIsland(uint startX, uint startY, uint width, uint height, int minValue, i
 |**int addAltitude**|高度の変動値|v0.1.0|
 
 
-## メソッド### **描画範囲取得/描画値取得**
+## メソッド
+### **描画範囲取得/描画値取得**
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
 |[**GetPointX**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetPointX)|描画始点座標Xを取得|v0.1.0|
