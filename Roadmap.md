@@ -5,7 +5,7 @@
 **add retouch classes**
 
 ### **v0.1.1**
-(**add dungeon classes**)[https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference-list#%E5%AF%BE%E5%BF%9C%E4%BA%88%E5%AE%9Adtlshape]
+[**add dungeon classes**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference-list#%E5%AF%BE%E5%BF%9C%E4%BA%88%E5%AE%9Adtlshape)
 
 ### **v0.1.0**
 |add dungeon classes|
