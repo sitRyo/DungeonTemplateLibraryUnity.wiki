@@ -1,6 +1,6 @@
 ## バージョン 0.1.0以降
 ```cs
-namespace DTL.Perlin {
+namespace DTL.Util {
     public class PerlinNoise
 }
 ```
