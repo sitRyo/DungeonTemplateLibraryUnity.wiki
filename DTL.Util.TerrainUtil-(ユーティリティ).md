@@ -22,7 +22,7 @@ TerrainUtil(Terrain terrain, List<Texture2D> texture2D, ITerrainDrawer terrainGe
 |**説明**|
 |---|
 |(1) 出力先のTerrain, Terrainに出力するTexture, Matrixを生成するインスタンス, HeightMapの縦横, 深さ, 平滑化を行う回数を指定したTerrainUtilのインスタンスを生成する。|
-|(2) |出力先のTerrain, Terrainに出力するTexture, Matrixを生成するインスタンス, HeightMapの縦横, 深さ, テクスチャを出力する条件を指定したリスト, 平滑化を行う回数を指定したTerrainUtilのインスタンスを生成する。
+|(2) 出力先のTerrain, Terrainに出力するTexture, Matrixを生成するインスタンス, HeightMapの縦横, 深さ, テクスチャを出力する条件を指定したリスト, 平滑化を行う回数を指定したTerrainUtilのインスタンスを生成する。
 
 
 ## プロパティ
