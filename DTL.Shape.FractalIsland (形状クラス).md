@@ -103,17 +103,12 @@ FractalIsland(uint startX, uint startY, uint width, uint height, int minValue, i
 |**ClearMinValue**|minValueを消去|v0.1.0|
 |[**Clear**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.Clear)|描画範囲とaltitudeを消去|v0.1.0|
 
-### 描画
-|**Name**|**Descriptions**|**Version**|
-|---|---|---|
-|**DrawNormalize(float[,])**|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
-
-
 ## インターフェースの実装
 |**Name**|**Descriptions**|**Version**|
 |---|---|---|
 |**[Draw(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|v0.1.0|
 |**[Create(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)**|Matrixに描画してMatrixを返す|v0.1.0|
+|**DrawNormalize(float[,])**|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
 
 ## Examples (C#)
 ```cs

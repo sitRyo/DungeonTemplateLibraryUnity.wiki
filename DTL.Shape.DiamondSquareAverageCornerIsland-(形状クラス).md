@@ -86,6 +86,7 @@ namespace DTL.Shape {
 |---|---|---|
 |**[Draw(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|v0.1.0|
 |**[Create(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)**|Matrixに描画してMatrixを返す|v0.1.0|
+|**DrawNormalize(float[,])**|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
 
 ## Examples (C#)
 ### コンソール出力
