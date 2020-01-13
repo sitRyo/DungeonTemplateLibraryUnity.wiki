@@ -6,7 +6,7 @@ namespace DTL.Shape {
 ```
 
 # 概要
-`PerlinIsland`とは **"Matrixにパーリンノイズを用いて地形を生成する"** 機能を持つクラスである。
+`PerlinIsland`とは **"Matrixの描画範囲にパーリンノイズを使用して地形を生成する"** 機能を持つクラスである。
 
 ## 継承
 [**DTL.Base.RectBasePerlin\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBasePerlin) → **DTL.Shape.PerlinIsland**
@@ -108,7 +108,7 @@ PerlinIsland(uint startX, uint startY, uint width, uint height, double frequency
 |[**ClearHeight**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.ClearHeight)|描画縦幅Hを消去|v0.1.0|
 |[**ClearPoint**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.ClearPoint)|描画始点座標(X,Y)を消去|v0.1.0|
 |[**ClearRange**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.ClearRange)|描画範囲(X,Y,W,H)を消去|v0.1.0|
-|[**ClearValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBasePerlin.ClearValue)|altitudeを消去|v0.1.0|
+|[**ClearValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBasePerlin.ClearValue)|frequencyを消去|v0.1.0|
 |[**Clear**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBasePerlin.Clear)|ClearRangeとClearValueを実行|v0.1.0|
 |**ClearFrequency**|frequencyを消去|v0.1.0|
 |**ClearOctaves**|octavesを消去|v0.1.0|
