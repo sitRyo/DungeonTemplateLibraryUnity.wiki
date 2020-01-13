@@ -12,7 +12,7 @@ namespace DTL.Shape {
 [**DTL.Base.RectBaseFractal\<TDerived>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal) → **DTL.Shape.FractalIsland**
 
 ## インターフェース
-[**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface)
+[**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface) <br>
 **ITerrainDrawer**
 
 ## コンストラクタ
