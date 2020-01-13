@@ -17,7 +17,7 @@ namespace DTL.Perlin {
 
 ## Example(C#)
 ```cs
-PerlinNoise noise = new PerlinNoise(); // set random seed.
+DTL.Util.PerlinNoise noise = new DTL.Util.PerlinNoise(); // set random seed.
 
 double frequency = 5.0; // 周波数。大きければ大きいほど起伏が激しくなる。
 uint octaves = 3; // 重ね合わせるノイズの数。
