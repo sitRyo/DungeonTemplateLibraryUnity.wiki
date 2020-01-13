@@ -77,5 +77,8 @@ public class GeneratePerlinIslandTerrain : MonoBehaviour {
 }
 ```
 
+## Output
+![コメント 2019-11-03 193644](https://user-images.githubusercontent.com/37650565/72233454-d3d8e000-360a-11ea-8ac0-79af0fbb9168.png)
+
 ## Todo
 任意の開始地点からHeightMapへの出力を可能にする。[**TerrainData.SetHeights**](https://docs.unity3d.com/ScriptReference/TerrainData.SetHeights.html)
