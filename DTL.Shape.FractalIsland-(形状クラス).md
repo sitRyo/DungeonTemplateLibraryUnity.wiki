@@ -205,4 +205,5 @@ public class GenerateFractalIslandTerrain : MonoBehaviour {
 ```
 
 ### Output
-![FractalIsland1](https://user-images.githubusercontent.com/37650565/71903855-59dace00-31a8-11ea-8b7f-0fb7def08f09.png)
+![コメント 2020-01-15 080341](https://user-images.githubusercontent.com/37650565/72390365-e4ee3200-376d-11ea-851e-bd3b630e2e0d.png)
+![コメント 2020-01-15 080530](https://user-images.githubusercontent.com/37650565/72390367-e61f5f00-376d-11ea-99c8-7b68c77c6ffd.png)
