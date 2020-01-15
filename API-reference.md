@@ -100,6 +100,7 @@ DTL.Shape.SimpleRogueLike(roomValue, roadValue, divisionMin, divisionRandMax, ro
 ```cs
 DTL.Shape.ClusteringMaze(roadValue).Draw(matrix);
 ```
+![ClusteringMaze1](https://user-images.githubusercontent.com/37650565/72414397-73d26d00-37b5-11ea-9956-275f951d2182.png)
 
 
 ***

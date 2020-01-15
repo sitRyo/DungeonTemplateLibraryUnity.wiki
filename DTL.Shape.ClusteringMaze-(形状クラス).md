@@ -119,3 +119,5 @@ public class ClusteringMazeGenerator : MonoBehaviour {
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 ```
 <img width="235" alt="ApiClusteringMaze1" src="https://user-images.githubusercontent.com/37650565/71677126-55d43800-2dc5-11ea-9529-8ce67fa03dba.png">
+
+![ClusteringMaze1](https://user-images.githubusercontent.com/37650565/72414397-73d26d00-37b5-11ea-9956-275f951d2182.png)
