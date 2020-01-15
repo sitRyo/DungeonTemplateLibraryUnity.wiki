@@ -7,7 +7,6 @@ RogueLikeList GetValue()
 描画値の[**RogueLikeList**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.RogueLikeList)を取得する。
 
 ## 戻り値
-(1) 自分自身の**参照値**を返す。
-
+(1) RougeLikeList
 ## 例外
 投げない
