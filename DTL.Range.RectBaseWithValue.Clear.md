@@ -3,7 +3,7 @@ BasicRect Clear()
 ```
 
 ## 概要
-ClearValueとClearRangeを実行する。
+[**ClearValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue.ClearValue)と[**ClearRange**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.ClearRange)を実行する。
 
 ## 戻り値
 (1) 自分自身の**参照値**を返す。
