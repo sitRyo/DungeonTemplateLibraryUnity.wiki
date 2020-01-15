@@ -27,7 +27,7 @@ namespace DTL.Range {
 |**RectBaseFractal\<TDerived>(uint startX, uint startY, uint width, uint height, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したRectBaseFractal\<TDerived>のインスタンスを生成します。|v0.1.0|
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**altitude**|public get, protected set|高度|v0.1.0|
 |**addAltitude**|public get, protected set|高度の変動値|v0.1.0|
 |**minValue**|public get, protected set|最低高度|v0.1.0|
@@ -43,8 +43,8 @@ namespace DTL.Range {
 |[**GetPoint**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.Getpoint)|描画始点を取得|v0.1.0|
 |[**GetValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue.GetValue)|高度を取得|v0.1.0|
 |[**GetAltitude**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetAltitude)|高度を取得|v0.1.0|
-|**GetMinValue(https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetMinValue)**|最低高度を取得|v0.1.0|
-|**GetAddAltitude(https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetAddAltitude)**|変動値を取得|v0.1.0|
+|[**GetMinValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetMinValue)|最低高度を取得|v0.1.0|
+|[**GetAddAltitude**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetAddAltitude)|変動値を取得|v0.1.0|
 
 ### 描画範囲指定/描画値指定
 
