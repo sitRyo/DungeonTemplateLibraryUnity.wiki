@@ -12,8 +12,8 @@ public interface DTL.Shape.IDrawer<in TMatrixVar>
 ## メソッド
 |**Modifier & Type**|**Name**|**Descriptions**|
 |:---|:---|:---|
-|**bool**|[**Draw(T[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)|Matrixに描画する|
-|**int[,]**|[**Create(T[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)|Matrixに描画して, 返り値としてMatrixを返す|
+|**bool**|[**Draw(TMatrixVar[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)|Matrixに描画する|
+|**int[,]**|[**Create(TMatrixVar[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)|Matrixに描画して, 返り値としてMatrixを返す|
 
 ## 拡張メソッド
 なし

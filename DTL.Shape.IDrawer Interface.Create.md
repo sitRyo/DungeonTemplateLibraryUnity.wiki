@@ -1,6 +1,6 @@
 ```cs
 // (1)
-int[,] Create(int[,] matrix)
+TMatrixVar[,] Create<TMatrixVar>(TMatrixVar[,] matrix)
 ```
 
 ## 概要
