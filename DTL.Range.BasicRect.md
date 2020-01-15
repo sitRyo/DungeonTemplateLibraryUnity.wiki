@@ -10,14 +10,14 @@ namespace DTL.Range {
 
 ## コンストラクタ
 |**Constructors**|**Descriptions**|**Version**|
-|---|---|---|---|
+|---|---|---|
 |**BasicRect()**|BasicRectのインスタンスを生成します。|v0.1.0|
 |**BasicRect([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange)**|描画範囲を持つBasicRectのインスタンスを生成する。|v0.1.0|
 |**BasicRect(uint startX, uint startY, uint width, uint height)**|描画範囲を持つBasicRectのインスタンスを生成する。|v0.1.0|
 
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
 |**uint width**|public get, protected set|描画横幅W|v0.1.0|
