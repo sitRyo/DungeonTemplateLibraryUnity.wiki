@@ -23,7 +23,7 @@ DTL.Shape.PerlinIsland(frequency, octaves, maxHeight, minHeight).Draw(matrix)
 |---|
 |minHeight ~ maxHeight|
 
-![コメント 2019-11-04 174216](https://user-images.githubusercontent.com/37650565/72233456-d3d8e000-360a-11ea-9473-da16bee58342.png)
+![コメント 2019-11-03 193644](https://user-images.githubusercontent.com/37650565/72233454-d3d8e000-360a-11ea-8ac0-79af0fbb9168.png)
 
 ### [・PerlinSolitaryIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
