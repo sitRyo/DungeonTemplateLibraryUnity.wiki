@@ -42,9 +42,9 @@ namespace DTL.Range {
 |[**GetHeight**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.Getheight)|描画縦幅Hを取得|v0.1.0|
 |[**GetPoint**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.Getpoint)|描画始点を取得|v0.1.0|
 |[**GetValue**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue.GetValue)|高度を取得|v0.1.0|
-|**GetAltitude**|高度を取得|v0.1.0|
-|**GetMinValue**|最低高度を取得|v0.1.0|
-|**GetAddAltitude**|変動値を取得|v0.1.0|
+|[**GetAltitude**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetAltitude)|高度を取得|v0.1.0|
+|**GetMinValue(https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetMinValue)**|最低高度を取得|v0.1.0|
+|**GetAddAltitude(https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseFractal.GetAddAltitude)**|変動値を取得|v0.1.0|
 
 ### 描画範囲指定/描画値指定
 
