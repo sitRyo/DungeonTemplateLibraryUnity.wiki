@@ -84,6 +84,7 @@ public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 |**int room**|public get, protected set|部屋の値|v0.1.0|
 |**int entrance**|public get, protected set|エントランスの値|v0.1.0|
 |**int way**|public get, protected set|道の値|v0.1.0|
+|**uint maxWay**|public get, protected set|生成する道の最大値|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**
@@ -100,6 +101,8 @@ public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 |[**GetRoom**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.GetRoom)|部屋の値を取得|v0.1.0
 |[**GetEntrance**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.GetEntrance)|エントランスの値を取得|v0.1.0|
 |[**GetWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.GetWay)|道の値を取得|v0.1.0|
+|[**GetMaxWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.GetMaxWay)|生成する道の最大値|v0.1.0|
+
 
 ### 描画範囲指定/描画値指定
 
@@ -118,6 +121,7 @@ public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 |[**SetRoom**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.SetRoom)|部屋の値を設定|v0.1.0
 |[**SetEntrance**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.SetEntrance)|エントランスの値を設定|v0.1.0|
 |[**SetWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.SetWay)|道の値を設定|v0.1.0|
+|[**SetMaxWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.SetMaxWay)|生成する道の最大値を設定|v0.1.0|
 
 ### 描画範囲消去/描画値消去
 
@@ -137,6 +141,7 @@ public RogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange
 |[**ClearRoom**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.ClearRoom)|部屋の値を消去|v0.1.0
 |[**ClearEntrance**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.ClearEntrance)|エントランスの値を消去|v0.1.0|
 |[**ClearWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.ClearWay)|道の値を消去|v0.1.0|
+|[**ClearMaxWay**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseRogueLike.ClearMaxWay)|生成する道の最大値を消去|v0.1.0|
 
 ## インターフェースの実装
 |**Name**|**Descriptions**|**Version**|
