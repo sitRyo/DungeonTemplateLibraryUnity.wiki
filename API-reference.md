@@ -23,4 +23,4 @@ DTL.Shape.PerlinIsland<shape_t>().draw(frequency, octaves, maxHeight, minHeight)
 |---|
 |minHeight ~ maxHeight|
 
-![コメント 2019-11-04 174216](https://user-images.githubusercontent.com/37650565/72233456-d3d8e000-360a-11ea-9473-da16bee58342.png)
+![コメント 2019-11-03 193644](https://user-images.githubusercontent.com/37650565/72233454-d3d8e000-360a-11ea-8ac0-79af0fbb9168.png)
