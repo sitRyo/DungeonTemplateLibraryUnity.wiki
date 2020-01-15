@@ -4,8 +4,8 @@
 
 ### [・FractalIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-```cpp
-DTL.Shape.FractalIsland<shape_t>().draw(minValue, altitude, addAltitude)
+```cs
+DTL.Shape.FractalIsland(minValue, altitude, addAltitude).Draw(matrix)
 ```
 |HeightValue|
 |---|
@@ -15,8 +15,8 @@ DTL.Shape.FractalIsland<shape_t>().draw(minValue, altitude, addAltitude)
 
 ### [・PerlinIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-```cpp
-DTL.Shape.PerlinIsland<shape_t>().draw(frequency, octaves, maxHeight, minHeight)
+```cs
+DTL.Shape.PerlinIsland(frequency, octaves, maxHeight, minHeight).Draw(matrix)
 ```
 
 |HeightValue|
@@ -24,3 +24,40 @@ DTL.Shape.PerlinIsland<shape_t>().draw(frequency, octaves, maxHeight, minHeight)
 |minHeight ~ maxHeight|
 
 ![コメント 2019-11-04 174216](https://user-images.githubusercontent.com/37650565/72233456-d3d8e000-360a-11ea-9473-da16bee58342.png)
+
+### [・PerlinSolitaryIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cs
+DTL.Shape.PerlinSolitaryIsland(truncatedProportion, mountainProportion, frequency, octaves, minHeight, maxHeight).Draw(matrix);
+```
+
+|HeightValue|
+|---|
+|minHeight ~ maxHeight|
+
+![PerlinSolitaryIsland](https://user-images.githubusercontent.com/37650565/72405411-167df200-379c-11ea-8212-d512c10dc247.png)
+
+### [・DiamondSquareAverageIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cs
+DTL.Shape.DiamondSquareAverageIsland(minValue, altitude, addAltitude).Draw(matrix);
+```
+
+|HeightValue|
+|---|
+|minValue ~ (altitude + addAltitude)|
+
+![DiamondSquareAverageIsland2](https://user-images.githubusercontent.com/37650565/72406336-37941200-379f-11ea-8066-1e84c7861844.png)
+
+### [・DiamondSquareAverageCornerIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cs
+DTL.Shape.DiamondSquareAverageCornerIsland(minValue, altitude, addAltitude).Draw(matrix);
+```
+
+|HeightValue|
+|---|
+|minValue ~ (altitude + addAltitude)|
+
+![IMG_0185](https://user-images.githubusercontent.com/37650565/71711243-6f1bc980-2e43-11ea-900b-ed302dd50a1e.JPG)
+
