@@ -1,5 +1,7 @@
 # API reference
 
+[📜DungeonTemplateLibarary Original Version's Api Reference Link is Here.](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
+
 ## [Type] Terrain Generation🌏 
 
 ### [・FractalIsland](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
