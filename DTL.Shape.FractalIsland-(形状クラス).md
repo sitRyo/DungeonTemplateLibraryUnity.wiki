@@ -13,7 +13,7 @@ namespace DTL.Shape {
 
 ## インターフェース
 [**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface) <br>
-**ITerrainDrawer**
+[**ITerrainDrawer**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.ITerrainDrawer-Interface)
 
 ## コンストラクタ
 ```cs
@@ -108,7 +108,7 @@ FractalIsland(uint startX, uint startY, uint width, uint height, int minValue, i
 |---|---|---|
 |**[Draw(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|v0.1.0|
 |**[Create(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)**|Matrixに描画してMatrixを返す|v0.1.0|
-|**DrawNormalize(float[,])**|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
+|[**DrawNormalize(float[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.ITerrainDrawer-Interface.DrawNormalize)|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
 
 ## Examples (C#)
 ```cs
