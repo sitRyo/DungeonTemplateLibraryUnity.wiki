@@ -1,6 +1,6 @@
 ```cs
 // (1)
-RectBaseRogueLike SetOutSideWall(int value);
+RectBaseRogueLike SetOutsideWall(int value);
 ```
 
 ## 概要
