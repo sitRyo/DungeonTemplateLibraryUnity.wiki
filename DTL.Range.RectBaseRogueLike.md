@@ -55,7 +55,7 @@ public RectBaseRogueLike(DTL.Base.Coordinate2DimensionalAndLength2Dimensionalmat
 ```
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**int outsideWall**|public get, protected set|外壁の値|v0.1.0|
 |**int wall**|public get, protected set|外壁の値|v0.1.0|
 |**int insideWall**|public get, protected set|内壁の値|v0.1.0|
