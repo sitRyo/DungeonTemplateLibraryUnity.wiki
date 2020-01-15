@@ -12,9 +12,9 @@
 
 ---
 
-# [**API reference 📚**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
+# [**API Reference 📚**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
 
-### [API reference 📚](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
+### [API Reference 📚](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
 
 ### [API List 📚](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference-list)
 
