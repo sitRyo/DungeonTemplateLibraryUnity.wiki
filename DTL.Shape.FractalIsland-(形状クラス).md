@@ -42,6 +42,7 @@ FractalIsland(uint startX, uint startY, uint width, uint height, int minValue, i
 ```
 
 |**説明**|
+|---|
 |(1) 初期値なしのインスタンスを生成する。|
 |(2) 描画範囲を指定したインスタンスを生成する。|
 |(3), (6), (9) 最小値を指定したインスタンスを生成する。|
