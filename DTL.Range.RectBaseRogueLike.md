@@ -54,18 +54,18 @@ public RectBaseRogueLike(uint startX, uint startY, uint width, uint height, Rogu
 public RectBaseRogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange matrixRange)         
 ```
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**int outsideWall**|外壁の値|v0.1.0|
-|**int wall**|外壁の値|v0.1.0|
-|**int insideWall**|内壁の値|v0.1.0|
-|**int room**|部屋の値|v0.1.0|
-|**int entrance**|エントランスの値|v0.1.0|
-|**int way**|道の値|v0.1.0|
-|**uint startX**|描画の開始点X|v0.1.0|
-|**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|描画横幅W|v0.1.0|
-|**uint height**|描画縦幅H|v0.1.0|
+|**int outsideWall**|public get, protected set|外壁の値|v0.1.0|
+|**int wall**|public get, protected set|外壁の値|v0.1.0|
+|**int insideWall**|public get, protected set|内壁の値|v0.1.0|
+|**int room**|public get, protected set|部屋の値|v0.1.0|
+|**int entrance**|エントランスの値|public get, protected set|v0.1.0|
+|**int way**|public get, protected set|道の値|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

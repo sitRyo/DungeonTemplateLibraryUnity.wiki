@@ -49,11 +49,11 @@ RandomVoronoi(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange ma
 
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**double probabilityValue**|TrueColorの生成確率|v0.1.0|
-|**int trueColor**|True時の値|v0.1.0|
-|**int falseColor**|Flase時の値|v0.1.0|
+|**double probabilityValue**|public get, protected set|TrueColorの生成確率|v0.1.0|
+|**int trueColor**|public get, protected set|True時の値|v0.1.0|
+|**int falseColor**|public get, protected set|Flase時の値|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

@@ -25,7 +25,7 @@ namespace DTL.Shape {
 |**AscendingOrder(int drawValue, uint startX, uint startY, uint width, uint height)**|初期描画値と描画範囲を指定したAscendingOrderのインスタンスを生成します。|v0.1.0|
 
 ## プロパティ
-|**Name**|**accessibility**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
 |**int DrawValue**|public get, protected set|Matrixに描画する値|v0.1.0|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|

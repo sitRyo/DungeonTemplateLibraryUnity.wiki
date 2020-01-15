@@ -42,13 +42,13 @@ RandomRect(uint endX, uint endY, uint width, uint height, int drawValue, double 
 |(6), (9) 描画範囲と描画値, 描画値を生成する確率を指定したRandomRectのインスタンスを生成する。| 
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**uint startX**|Matrixの始点x|v0.1.0|
-|**uint startY**|Matrixの終点y|v0.1.0|
-|**uint width**|Matrixの横幅|v0.1.0|
-|**uint height**|Matrixの縦幅|v0.1.0|
-|**int drawValue**|描画値|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
+|**int drawValue**|public get, protected set|描画値|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

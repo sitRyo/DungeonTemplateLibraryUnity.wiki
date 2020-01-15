@@ -41,20 +41,20 @@ SimpleRogueLike(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange 
 |(5) ~ (8) それぞれ描画範囲が追加されたコンストラクタ。|
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**uint startX**|描画の開始点X|v0.1.0|
-|**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|描画横幅W|v0.1.0|
-|**uint height**|描画縦幅H|v0.1.0|
-|**int roomValue**|部屋の値|v0.1.0|
-|**int roadValue**|道の値|v0.1.0|
-|**uint divisionMin**|部屋生成候補数の最小値|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
+|**int roomValue**|public get, protected set|部屋の値|v0.1.0|
+|**int roadValue**|public get, protected set|道の値|v0.1.0|
+|**uint divisionMin**|public get, protected set|部屋生成候補数の最小値|v0.1.0|
 |**uint divisionRandMax**|divisionの振れ幅|v0.1.0|
-|**uint roomMinX**|部屋のX軸の最小値|v0.1.0|
-|**uint roomRandMaxX**|roomMinXの振れ幅|v0.1.0|
-|**uint roomMinY**|部屋のY軸の最小値|v0.1.0|
-|**uint roomRandMaxY**|roomMinYの振れ幅|v0.1.0|
+|**uint roomMinX**|public get, protected set|部屋のX軸の最小値|v0.1.0|
+|**uint roomRandMaxX**|public get, protected set|roomMinXの振れ幅|v0.1.0|
+|**uint roomMinY**|public get, protected set|部屋のY軸の最小値|v0.1.0|
+|**uint roomRandMaxY**|public get, protected set|roomMinYの振れ幅|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

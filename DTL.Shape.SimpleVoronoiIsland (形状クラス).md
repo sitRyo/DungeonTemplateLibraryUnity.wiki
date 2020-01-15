@@ -50,11 +50,11 @@ SimpleVoronoiIsland(DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRa
 
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**double probabilityValue**|landValueの生成確率|v0.1.0|
-|**int landValue**|True時の値|v0.1.0|
-|**int seaValue**|Flase時の値|v0.1.0|
+|**double probabilityValue**|public get, protected set|landValueの生成確率|v0.1.0|
+|**int landValue**|public get, protected set|True時の値|v0.1.0|
+|**int seaValue**|public get, protected set|Flase時の値|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

@@ -55,17 +55,16 @@ PerlinIsland(uint startX, uint startY, uint width, uint height, double frequency
 |(5), (8), (11) 最小値と高度, 高度の変動値を指定したインスタンスを生成する。|
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**[DrawValue](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.RectBaseWithValue.DrawValue)**|Matrixに描画する値|v0.1.0|
-|**uint startX**|描画の開始点X|v0.1.0|
-|**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|描画横幅W|v0.1.0|
-|**uint height**|描画縦幅H|v0.1.0|
-|**double frequency**|周波数|v0.1.0|
-|**uint octaves**|オクターブ|v0.1.0|
-|**int minHeight**|高さの最小値|v0.1.0|
-|**int maxHeight**|高さの最高値|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
+|**double frequency**|public get, protected set|周波数|v0.1.0|
+|**uint octaves**|public get, protected set|オクターブ|v0.1.0|
+|**int minHeight**|public get, protected set|高さの最小値|v0.1.0|
+|**int maxHeight**|public get, protected set|高さの最高値|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

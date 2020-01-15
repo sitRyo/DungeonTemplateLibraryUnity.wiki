@@ -16,12 +16,12 @@ namespace DTL.Range {
 |**BasicRect(uint startX, uint startY, uint width, uint height)**|描画範囲を持つBasicRectのインスタンスを生成する。|v0.1.0|
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|**uint startX**|描画の開始点X|v0.1.0|
-|**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|描画横幅W|v0.1.0|
-|**uint height**|描画縦幅H|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**

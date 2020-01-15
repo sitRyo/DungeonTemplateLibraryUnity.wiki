@@ -24,13 +24,13 @@ namespace DTL.Shape {
 |**HalfMixRect([DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Base.Coordinate2DimensionalAndLength2DimensionalmatrixRange) matrixRange, [IList\<int>](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ilist-1?view=netframework-4.8) drawValue)**|描画値を格納するリストと描画範囲を指定したHalfMixRectのインスタンスを生成します。|v0.1.0|
 
 ## プロパティ
-|**Name**|**Descriptions**|**Version**|
+|**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|
-|[**IList\<int>**](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ilist-1?view=netframework-4.8)|描画値|v0.1.0|
-|**uint startX**|描画の開始点X|v0.1.0|
-|**uint startY**|描画の開始点Y|v0.1.0|
-|**uint width**|描画横幅W|v0.1.0|
-|**uint height**|描画縦幅H|v0.1.0|
+|[**IList\<int>**](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ilist-1?view=netframework-4.8)|public get, protected set|描画値|v0.1.0|
+|**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
+|**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
+|**uint width**|public get, protected set|描画横幅W|v0.1.0|
+|**uint height**|public get, protected set|描画縦幅H|v0.1.0|
 
 ## メソッド
 ### **描画範囲取得/描画値取得**
