@@ -25,7 +25,7 @@ namespace DTL.Shape {
 
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |[**IList\<int>**](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ilist-1?view=netframework-4.8)|public get, protected set|描画値|v0.1.0|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|

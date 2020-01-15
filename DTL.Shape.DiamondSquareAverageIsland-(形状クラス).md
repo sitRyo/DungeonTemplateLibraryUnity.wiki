@@ -32,9 +32,10 @@ namespace DTL.Shape {
 |**DiamondSquareAverageIsland(uint startX, uint startY, uint width, uint height, int minValue)**|描画範囲と最低高度を指定したDiamondSquareAverageIslandのインスタンスを生成します。|v0.1.0|
 |**DiamondSquareAverageIsland(uint startX, uint startY, uint width, uint height, int minValue, int altitude)**|描画範囲と最低高度, 高度を指定したDiamondSquareAverageIslandのインスタンスを生成します。|v0.1.0|
 |**DiamondSquareAverageIsland(uint startX, uint startY, uint width, uint height, int minValue, int altitude, int addAltitude)**|描画範囲と最低高度, 高度, HeightMapの各要素に`[0, addAlititude]`の間で追加される変動値を指定したDiamondSquareAverageIslandのインスタンスを生成します。|v0.1.0|
+
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
 |**uint width**|public get, protected set|描画横幅W|v0.1.0|
