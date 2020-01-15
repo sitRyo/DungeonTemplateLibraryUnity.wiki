@@ -1,6 +1,6 @@
 ```cs
 // (1)
-BasicRect GetSetPointY(uint value)
+BasicRect SetPointY(uint value)
 ```
 
 ## 概要
@@ -16,9 +16,9 @@ BasicRect GetSetPointY(uint value)
 ```cs
 Border border = new Border(5);
 var matrix = new int[10, 10];
-border.SetWidth(5).SetHeight(5);
-Debug.Log(border.GetWidth());
-Debug.Log(border.GetHeight());
+border.SetPointX(3).SetPointY(4);
+Debug.Log(border.GetPointX());
+Debug.Log(border.GetPointY());
 border.Draw(matrix);
 new OutputConsole().Draw(matrix);
 ```
@@ -26,16 +26,16 @@ new OutputConsole().Draw(matrix);
 ### Output
 
 ```
-5
-5
-5 5 5 5 5 0 0 0 0 0 
-5 0 0 0 5 0 0 0 0 0 
-5 0 0 0 5 0 0 0 0 0 
-5 0 0 0 5 0 0 0 0 0 
-5 5 5 5 5 0 0 0 0 0 
+3
+4
 0 0 0 0 0 0 0 0 0 0 
 0 0 0 0 0 0 0 0 0 0 
 0 0 0 0 0 0 0 0 0 0 
 0 0 0 0 0 0 0 0 0 0 
-0 0 0 0 0 0 0 0 0 0 
+0 0 0 5 5 5 5 5 5 5 
+0 0 0 5 0 0 0 0 0 5 
+0 0 0 5 0 0 0 0 0 5 
+0 0 0 5 0 0 0 0 0 5 
+0 0 0 5 0 0 0 0 0 5 
+0 0 0 5 5 5 5 5 5 5 
 ```
