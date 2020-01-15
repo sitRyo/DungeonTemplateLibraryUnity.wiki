@@ -41,6 +41,7 @@ RectBasePerlin(uint startX, uint startY, uint width, uint height, double frequen
 ```
 
 |**説明**|
+|---|
 |(1) 初期値なしのインスタンスを生成する。|
 |(2) 描画範囲を指定したインスタンスを生成する。|
 |(3), (6), (9) 最小値を指定したインスタンスを生成する。|
@@ -49,7 +50,7 @@ RectBasePerlin(uint startX, uint startY, uint width, uint height, double frequen
 
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**DrawValue**|public get, protected set|Matrixに描画する値|v0.1.0|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
