@@ -27,7 +27,7 @@ namespace DTL.Shape {
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
 |---|---|---|---|
-|**int DrawValue**|public get, protected set|Matrixに描画する値|v0.1.0|
+|**int drawValue**|public get, protected set|Matrixに描画する値|v0.1.0|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
 |**uint width**|public get, protected set|描画横幅W|v0.1.0|
