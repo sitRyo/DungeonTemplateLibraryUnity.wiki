@@ -13,7 +13,7 @@ namespace DTL.Shape {
 
 ## インターフェース
 [**IDrawer\<int>**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface) <br>
-**ITerrainDrawer**
+[**ITerrainDrawer**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.ITerrainDrawer-Interface)
 
 ## コンストラクタ
 ```cs
@@ -56,7 +56,7 @@ PerlinIsland(uint startX, uint startY, uint width, uint height, double frequency
 
 ## プロパティ
 |**Name**|**Accessibility**|**Descriptions**|**Version**|
-|---|---|---|
+|---|---|---|---|
 |**uint startX**|public get, protected set|描画の開始点X|v0.1.0|
 |**uint startY**|public get, protected set|描画の開始点Y|v0.1.0|
 |**uint width**|public get, protected set|描画横幅W|v0.1.0|
@@ -69,7 +69,7 @@ PerlinIsland(uint startX, uint startY, uint width, uint height, double frequency
 ## メソッド
 ### **描画範囲取得/描画値取得**
 |**Name**|**Descriptions**|**Version**|
-|---|---|---|---|
+|---|---|---|
 |[**GetPointX**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetPointX)|描画始点座標Xを取得|v0.1.0|
 |[**GetPointY**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetPointY)|描画始点座標Yを取得|v0.1.0|
 |[**GetWidth**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Range.BasicRect.GetWidth)|描画横幅Wを取得|v0.1.0|
@@ -119,7 +119,7 @@ PerlinIsland(uint startX, uint startY, uint width, uint height, double frequency
 |---|---|---|
 |**[Draw(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Draw)**|Matrixに描画する|v0.1.0|
 |**[Create(int[,])](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.IDrawer-Interface.Create)**|Matrixに描画してMatrixを返す|v0.1.0|
-|**DrawNormalize(float[,])**|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
+|[**DrawNormalize(float[,])**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/DTL.Shape.ITerrainDrawer-Interface.DrawNormalize)|[0, 1]に正規化した値をMatrixに描画する|v0.1.0|
 
 
 ## Examples (C#)
