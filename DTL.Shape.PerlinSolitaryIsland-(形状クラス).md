@@ -254,7 +254,7 @@ public class GeneratePerlinSolitaryIslandTerrain : MonoBehaviour {
 ```
 
 ## Output
-![PerlinSolitary1](https://user-images.githubusercontent.com/37650565/72239241-afd5c880-3623-11ea-9c56-eb80ab42ae03.png)
+![PerlinSolitaryIsland](https://user-images.githubusercontent.com/37650565/72405411-167df200-379c-11ea-8212-d512c10dc247.png)
 
 ## truncatedProportionとmountainProportionによる地形の変化
-[**(dtl::shape::PerlinSolitaryIsland (形状クラス))**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)#%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF)
+[**dtl::shape::PerlinSolitaryIsland (形状クラス)**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)#%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF)
