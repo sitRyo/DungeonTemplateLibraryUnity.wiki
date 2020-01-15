@@ -1,11 +1,36 @@
-# 概要
-Matrixに値を書き込みます。返り値は常に`bool`です。
-
-## バージョン v0.1.0以降
 ```cs
-public bool Draw(T[,] matrix);
+// (1)
+void Draw<TMatrixVar>(TMatrixVar[,] matrix)
 ```
 
-## パラメータ
-* `matrix` T[,] <br>
-値を書き込む2次元のMatrixです。
+## 概要
+Matrixに描画する。
+
+## 戻り値
+(1) 返り値なし
+
+## 例外
+投げない
+
+### Example
+```cs
+Border border = new Border(5);
+var matrix = int[10, 10];
+border.Create(matrix);
+new OutputConsole().Draw(matrix);
+```
+
+### Output
+
+```
+5 5 5 5 5 5 5 5 5 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 0 0 0 0 0 0 0 0 5 
+5 5 5 5 5 5 5 5 5 5 
+```
