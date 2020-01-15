@@ -2,7 +2,7 @@
 // (1)
 uint GetPointY()
 // (2)
-BasicRect GetPointY()
+BasicRect GetPointY(ref uint value)
 ```
 
 ## 概要
