@@ -10,7 +10,7 @@ BasicRect GetPointX()
 
 ## 戻り値
 (1) 戻り値の型は`uint`である。<br>
-(2) 戻り値はRectBaseの**参照値**である。
+(2) 戻り値はBasicRectの**参照値**である。
 
 ## 例外
 投げない
