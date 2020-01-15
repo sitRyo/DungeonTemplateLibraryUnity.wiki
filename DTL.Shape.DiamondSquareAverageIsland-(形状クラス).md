@@ -250,3 +250,5 @@ public class GenerateDiamondSquareAverageIsland : MonoBehaviour {
 
 ```
 
+![DiamondSquareAverageIsland1](https://user-images.githubusercontent.com/37650565/72406333-3662e500-379f-11ea-8a35-4abfebb50000.png)
+![DiamondSquareAverageIsland2](https://user-images.githubusercontent.com/37650565/72406336-37941200-379f-11ea-8066-1e84c7861844.png)
