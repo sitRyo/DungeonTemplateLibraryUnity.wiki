@@ -28,6 +28,12 @@
 # エディター拡張
 [>> DTL Editor Extension](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/404)
 
+# 疑似乱数生成器(DTL.Random)
+|クラス名|説明|対応バージョン|
+|:---|:---|:---|
+|DTLRandom|System.RandomのWrapper|v0.1.0|
+|XorShift|疑似乱数生成器|v0.1.0|
+|RandomBase|一様分布生成や正規化などUtilityを含んだクラス|v0.1.0|
 
 # コンソール出力(DTL.Console)
 |クラス名|説明|対応バージョン|
