@@ -133,4 +133,3 @@ public class HalfMixRectGenerator : MonoBehaviour {
 0 0 0 3 0 5 2 0 1 0 0 0 5 5 0 0 0 0 0 0 3 0 5 0 2 0 0 0 0 0 1 0 2 0 0 0 0 0 4 5 
 ```
 <img width="494" alt="ApiHalfMixRect1" src="https://user-images.githubusercontent.com/37650565/71712653-7c3bb700-2e49-11ea-8d9b-b49b303d3148.png">
-50a1e.JPG)
