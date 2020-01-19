@@ -1,5 +1,8 @@
 
-# DownLoad
+# Download
+
+### [Download 📥](https://github.com/sitRyo/DungeonTemplateLibraryUnity/releases)
+
 ### [How to Install :mortar_board:](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/How-to-install)
 
 ---
